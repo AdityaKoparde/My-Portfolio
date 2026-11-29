@@ -217,17 +217,6 @@
     position: relative;
     padding-block: clamp(36px, 5vw, 88px) clamp(40px, 5vw, 64px);
   }
-  .hero-grid {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: min(calc(100% - var(--pad) * 2), calc(var(--maxw) - var(--pad) * 2));
-    background-image: linear-gradient(to right, var(--border) 1px, transparent 1px);
-    background-size: 25% 100%;
-    opacity: .9;
-    pointer-events: none;
   }
   .hero-inner {
     display: grid;
