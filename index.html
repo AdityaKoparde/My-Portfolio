@@ -3,77 +3,167 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Your Name – Portfolio</title>
+<title>Aditya B Koparde — Computer Science and Business Systems</title>
+<meta name="description" content="Aditya B Koparde — Computer Science and Business Systems student at Visvesvaraya Technological University. Full-stack projects in React, TypeScript, Node and Python. Open to internships.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aditya B Koparde">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Aditya B Koparde — Computer Science and Business Systems">
+<meta property="og:description" content="CSBS student at Visvesvaraya Technological University building full-stack products — React and TypeScript in front, Node and Python services behind. Open to internships.">
+<!-- Absolute URLs are required for link previews: change the two origins below if the domain changes -->
+<meta property="og:url" content="https://my-portfolio-zeta-black-62.vercel.app/">
+<meta property="og:image" content="https://my-portfolio-zeta-black-62.vercel.app/images/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portrait of Aditya B Koparde">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aditya B Koparde — Computer Science and Business Systems">
+<meta name="twitter:description" content="CSBS student at Visvesvaraya Technological University building full-stack products — React and TypeScript in front, Node and Python services behind. Open to internships.">
+<meta name="twitter:image" content="https://my-portfolio-zeta-black-62.vercel.app/images/og.png">
+<meta name="twitter:image:alt" content="Portrait of Aditya B Koparde">
+<meta name="theme-color" content="#EFF0E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1412" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314513E'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' font-weight='700' fill='%23F2F4EE' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-<header><div class="wrap">
-  <a class="logo" href="#top" data-f="name">Your Name</a>
-  <nav>
-    <a class="hide-sm" href="#about">About</a>
-    <a href="#work">Work</a>
-    <a class="hide-sm" href="#experience">Education</a>
-    <a href="#contact">Contact</a>
-    <button id="theme" aria-label="Toggle dark mode">◐</button>
-  </nav>
-</div></header>
+<a class="skip" href="#main">Skip to content</a>
 
-<main id="top">
-<div class="wrap">
-  <div class="hero">
-    <div>
-      <h1 data-f="headline">Headline about what you do</h1>
-      <p data-f="intro">One or two sentences on who you help and how.</p>
-      <a class="btn primary" href="#work">View projects</a>
-      <a class="btn ghost" href="Aditya_B_Koparde_Resume.pdf" download>Download resume</a>
-      <a class="btn ghost" href="#contact">Get in touch</a>
-    </div>
-    <img class="photo" id="photo" src="images/profile.jpg" alt="Portrait of Aditya B Koparde">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top">Aditya B Koparde</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="theme" type="button" aria-label="Switch to dark theme" aria-pressed="false"></button>
+    </nav>
   </div>
+</header>
 
-  <section id="about">
-    <h2>About</h2>
-    <div class="about">
-      <p data-f="about">A short paragraph about your background and approach.</p>
-      <ul class="skills" id="skills"></ul>
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1 class="name"><span class="mask"><span class="mask-i" id="name">Aditya B Koparde</span></span></h1>
+        <p class="role reveal" data-step="1" id="role"></p>
+        <div class="ctas reveal" data-step="2">
+          <a class="btn btn-primary" id="resume" href="Aditya_B_Koparde_Resume.pdf" download>
+            Download resume
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14"/></svg>
+          </a>
+          <a class="btn btn-secondary" href="#contact">Email me</a>
+        </div>
+        <p class="avail reveal" data-step="3">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="availability"></span>
+        </p>
+      </div>
+      <figure class="portrait reveal" data-step="2">
+        <img id="photo" src="images/profile.jpg" alt="Portrait of Aditya B Koparde" width="340" height="420">
+        <figcaption>Belagavi, Karnataka.</figcaption>
+      </figure>
     </div>
   </section>
 
-  <section id="work">
-    <h2>Projects</h2>
-    <div class="grid" id="projects"></div>
+  <section class="section" id="about">
+    <div class="wrap">
+      <h2 class="section-title">About</h2>
+      <div class="cols">
+        <div class="prose" id="about-body"></div>
+        <aside class="side">
+          <p class="label">Now</p>
+          <p class="side-text" id="now"></p>
+          <hr class="rule">
+          <p class="label">Based in</p>
+          <p class="side-text" id="based"></p>
+        </aside>
+      </div>
+    </div>
   </section>
 
-  <section id="experience">
-    <h2>Education</h2>
-    <div id="jobs"></div>
+  <section class="section" id="education">
+    <div class="wrap">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline" id="timeline"></div>
+    </div>
   </section>
 
-  <section id="languages">
-    <h2>Languages</h2>
-    <div id="langs"></div>
+  <section class="section" id="skills">
+    <div class="wrap">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills" id="skills-body"></div>
+    </div>
   </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <form id="form">
-      <label>Name<input name="n" required autocomplete="name"></label>
-      <label>Email<input name="e" type="email" required autocomplete="email"></label>
-      <label>Message<textarea name="m" rows="4" required></textarea></label>
-      <button class="btn primary" type="submit">Send message</button>
-    </form>
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title">Projects</h2>
+        <p class="meta" id="projects-meta"></p>
+      </div>
+      <div class="proj-list" id="projects-list"></div>
+    </div>
   </section>
-</div>
+
+  <section class="section" id="languages">
+    <div class="wrap">
+      <h2 class="section-title">Languages</h2>
+      <div class="langs" id="langs"></div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-cols">
+        <form id="form" novalidate>
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="n" autocomplete="name" required placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="e" type="email" autocomplete="email" required placeholder="you@company.com">
+          </div>
+          <div class="field">
+            <label for="f-msg">Message</label>
+            <textarea id="f-msg" name="m" rows="4" required placeholder="What you'd like to talk about"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="direct">
+          <p class="label">Or email directly</p>
+          <a class="email-link" id="email-link" href="#"></a>
+          <button class="copy-btn" id="copy" type="button">Copy address</button>
+          <hr class="rule">
+          <div class="socials">
+            <a id="li" href="#">LinkedIn</a>
+            <a id="gh" href="#">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer><div class="wrap">
-  <span data-f="footer">© 2026 Your Name</span> ·
-  <a id="li" href="#">LinkedIn</a> · <a id="gh" href="#">GitHub</a>
-</div></footer>
-
-<script src="script.js"></script>
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <span id="foot-name"></span>
+    <span id="foot-loc"></span>
+  </div>
+</footer>
 </body>
 </html>
