@@ -1,10 +1,11 @@
+/* ===== EDIT THIS BLOCK: all site content lives here ===== */
 const CONFIG = {
   name: "Aditya B Koparde",
   role: "Computer Science and Business Systems student at Visvesvaraya Technological University. I build full-stack products — React and TypeScript in front, Node and Python services behind.",
   availability: "Open to internships · remote or on-site around Belagavi",
   resume: "Aditya_B_Koparde_Resume.pdf",
   about: [
-    "I'm studying Computer Science and Business Systems at VTU — a course that sits between computer science and how a business actually runs.
+    "I'm studying Computer Science and Business Systems at VTU — a course that sits between computer science and how a business actually runs. Most of what I know comes from building: a multilingual civic grievance platform with its own Python AI service, a food-rescue dispatcher for surplus canteen meals, and VetScan360, an animal-screening tool I'm building for an IDT project.",
     "I'm looking for an internship or a first real project where the work matters, the feedback is honest, and I can be useful while I learn. I'd rather be corrected than flattered."
   ],
   now: "Currently working on VetScan360 for an IDT project.",
@@ -15,6 +16,7 @@ const CONFIG = {
       year: "2026 — present",
       title: "B.Tech, Computer Science and Business Systems",
       org: "Visvesvaraya Technological University",
+      note: "Coursework in programming, databases and business systems."
     },
     {
       year: "2025 — 2026",
@@ -83,6 +85,7 @@ const CONFIG = {
   github: "https://github.com/AdityaKoparde",
   footer: "© 2026 Aditya B Koparde"
 };
+/* ===== END EDIT BLOCK ===== */
 
 const $ = s => document.querySelector(s);
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
