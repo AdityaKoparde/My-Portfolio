@@ -217,7 +217,6 @@
     position: relative;
     padding-block: clamp(36px, 5vw, 88px) clamp(40px, 5vw, 64px);
   }
-  }
   .hero-inner {
     display: grid;
     gap: 28px;
