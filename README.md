@@ -2,7 +2,7 @@
 
 My personal site: who I am, what I'm studying, the projects I've shipped, and how to reach me.
 
-Live: <https://my-portfolio-zeta-black-62.vercel.app>
+Live: [Aditya B Koparde Portfolio](https://adityabkoparde.vercel.app/)
 
 Built by hand — no framework, no build step, no dependencies. Three files and an image folder that run anywhere static files are served.
 
