@@ -1,4 +1,3 @@
-/* ===== EDIT THIS BLOCK: all site content lives here ===== */
 const CONFIG = {
   name: "Aditya B Koparde",
   role: "Computer Science and Business Systems student at Visvesvaraya Technological University. I build full-stack products — React and TypeScript in front, Node and Python services behind.",
@@ -34,7 +33,7 @@ const CONFIG = {
 
   skills: [
     { group: "Languages & data", items: ["Python", "C", "MySQL", "HTML", "CSS", "JavaScript"] },
-    { group: "Tools", items: ["Canva", "MS Office"] }
+    { group: "Tools", items: ["Canva", "MS Office", "Solid Edge - Computer Based Engineering Drawing (CAED)"] }
   ],
 
   projects: [
@@ -56,11 +55,11 @@ const CONFIG = {
     },
     {
       year: "2026",
-      title: "TaskMate",
+      title: "Duvora Tasks",
       text: "A responsive task manager for students — add assignments, set deadlines, and see what's due without opening a spreadsheet.",
       stack: "HTML · CSS · JavaScript · localStorage",
-      live: "https://taskmate-omfv.onrender.com/",
-      repo: "https://github.com/AdityaKoparde/TaskMate"
+      live: "duvora-tasks.vercel.app",
+      repo: "https://github.com/AdityaKoparde/duvora-tasks"
     },
     {
       year: "2026",
@@ -85,12 +84,10 @@ const CONFIG = {
   github: "https://github.com/AdityaKoparde",
   footer: "© 2026 Aditya B Koparde"
 };
-/* ===== END EDIT BLOCK ===== */
 
 const $ = s => document.querySelector(s);
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-/* ---------- render content ---------- */
 $("#name").textContent = CONFIG.name;
 $("#role").textContent = CONFIG.role;
 $("#availability").textContent = CONFIG.availability;
@@ -144,7 +141,6 @@ $("#email-link").href = "mailto:" + CONFIG.email;
 $("#li").href = CONFIG.linkedin;
 $("#gh").href = CONFIG.github;
 
-/* ---------- theme ---------- */
 const SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10 1.4 1.4m0-12.8-1.4 1.4m-10 10-1.4 1.4"/></svg>';
 const MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>';
 const themeBtn = $("#theme");
@@ -174,7 +170,6 @@ themeBtn.addEventListener("click", () => {
   paintThemeBtn();
 });
 
-/* ---------- mobile menu ---------- */
 const menuBtn = $("#menu-btn");
 const nav = $("#site-nav");
 menuBtn.addEventListener("click", () => {
@@ -187,7 +182,6 @@ nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
   menuBtn.setAttribute("aria-expanded", "false");
 }));
 
-/* ---------- copy email ---------- */
 const copyBtn = $("#copy");
 const status = $("#status");
 copyBtn.addEventListener("click", async () => {
@@ -200,7 +194,6 @@ copyBtn.addEventListener("click", async () => {
   setTimeout(() => { copyBtn.textContent = "Copy address"; }, 2000);
 });
 
-/* ---------- contact form ---------- */
 $("#form").addEventListener("submit", e => {
   e.preventDefault();
   const form = e.target;
@@ -215,7 +208,6 @@ $("#form").addEventListener("submit", e => {
   location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent("Portfolio enquiry from " + f.get("n"))}&body=${encodeURIComponent(body)}`;
 });
 
-/* ---------- motion ---------- */
 const reduce = matchMedia("(prefers-reduced-motion: reduce)");
 
 requestAnimationFrame(() => {
@@ -236,7 +228,6 @@ if (!reduce.matches && "IntersectionObserver" in window) {
   document.querySelectorAll(".section, .timeline").forEach(el => el.classList.add("is-in"));
 }
 
-/* ---------- active nav ---------- */
 const links = [...nav.querySelectorAll('a[href^="#"]')];
 const targets = links
   .map(a => ({ a, el: document.querySelector(a.getAttribute("href")) }))
