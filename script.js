@@ -7,7 +7,7 @@ const CONFIG = {
     "I'm studying Computer Science and Business Systems at VTU — a course that sits between computer science and how a business actually runs. Most of what I know comes from building: a multilingual civic grievance platform with its own Python AI service, a food-rescue dispatcher for surplus canteen meals, and VetScan360, an animal-screening tool I'm building for an IDT project.",
     "I'm looking for an internship or a first real project where the work matters, the feedback is honest, and I can be useful while I learn. I'd rather be corrected than flattered."
   ],
-  now: "Currently working on VetScan360 for an IDT project.",
+  now: "Brainstorming ideas for new projects.",
   basedIn: "Belagavi, Karnataka, India",
 
   education: [
